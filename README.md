@@ -581,7 +581,7 @@ MIT License - See LICENSE file for details
 
 - Built with [Sui](https://sui.io/) blockchain
 - Uses [NestJS](https://nestjs.com/) framework
-- Powered by [@mysten/sui.js](https://www.npmjs.com/package/@mysten/sui.js)
+- Powered by [@mysten/sui](https://www.npmjs.com/package/@mysten/sui)
 
 ---
 
